@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820279922213",
+    "project_id": "my-daily-tasks-19903",
+    "storage_bucket": "my-daily-tasks-19903.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820279922213:android:b43ccf313fb88c213bb9cc",
+        "android_client_info": {
+          "package_name": "com.manrajdevops.mydailytasks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwu0KSvX0_hBM0xqr6_Xcriso3ta8JGRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
